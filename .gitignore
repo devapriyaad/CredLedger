@@ -1,8 +1,0 @@
-# Ignore everything by default
-*
-
-# Track only these
-!src/App.js
-!src/CredLedger.css
-!package.json
-!package-lock.json
